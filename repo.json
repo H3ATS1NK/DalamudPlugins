@@ -1,0 +1,43 @@
+[
+    {
+        "Author":  "H3ATS1NK",
+        "Name":  "Prime Chat",
+        "InternalName":  "PrimeChat",
+        "AssemblyVersion":  "0.1.0.0",
+        "Description":  "Prime Chat replaces the game\u0027s chat log with a window that is easier to read: bigger text, clear channel colours, tabs that never run out of room, a tab for each person you send tells to, search across your saved history, and clickable item, map and player links. It also has an optional desktop window you can move anywhere, even with one monitor. Works with keyboard and mouse, and with a controller. Type /pchat to open or close it.\n\nYour chat history is saved only on your PC, in the plugin\u0027s config folder, and you can delete it from the settings. Nothing is uploaded: no telemetry and no web calls, except a link you click and confirm. Prime Chat sends only the line you typed and confirmed with Enter, through the game\u0027s own chat box, with no automation, auto-replies or macros.\n\nUnofficial; not affiliated with Square Enix.",
+        "ApplicableVersion":  "any",
+        "RepoUrl":  "https://github.com/H3ATS1NK/PrimeChat",
+        "Tags":  [
+                     "chat",
+                     "chat log",
+                     "chatlog",
+                     "tells",
+                     "tabs",
+                     "search",
+                     "history",
+                     "controller",
+                     "font",
+                     "ui",
+                     "pop out",
+                     "desktop window"
+                 ],
+        "CategoryTags":  [
+                             "utility",
+                             "ui"
+                         ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "Punchline":  "A bigger, clearer chat window with easy tabs, tell tabs, search and saved history.",
+        "AcceptsFeedback":  true,
+        "DownloadLinkInstall":  "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.1.0.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.1.0.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/H3ATS1NK/PrimeChat/releases/download/v0.1.0.0/latest.zip",
+        "TestingAssemblyVersion":  "0.1.0.0",
+        "IsTestingExclusive":  false,
+        "IconUrl":  "https://raw.githubusercontent.com/H3ATS1NK/PrimeChat/main/images/icon.png",
+        "LastUpdate":  1796576558
+    }
+]
