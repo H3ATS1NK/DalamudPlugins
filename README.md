@@ -2,13 +2,13 @@
 
 A custom plugin repository for Dalamud (XIVLauncher), the plugin system for Final Fantasy XIV on PC.
 
-> New and not yet tried in game: Sprout+'s own walkway maps, and everything new in Prime Chat 0.2.2 (listed under
+> New and not yet tried in game: Sprout+'s own walkway maps, and everything new in Prime Chat 0.2.3 (listed under
 > Prime Chat below). Tell us what you find (see [Feedback](#feedback)).
 
 | Plugin | Version | What it does | More |
 |---|---|---|---|
 | **Sprout+** | 0.9.0.0 | A leveling guide from level 1 to 100: a small card shows your next step, and a line on screen leads you there. | [About Sprout+](#sprout) |
-| **Prime Chat** | 0.2.2.0 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
+| **Prime Chat** | 0.2.3.0 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
 
 These are unofficial third-party tools. They are not made, checked or endorsed by Square Enix. Third-party tools may
 be against the game's terms of service, so use them at your own risk.
@@ -44,7 +44,14 @@ that never run out of room, a tab for each person you send tells to, search acro
 item, map and player links. It also has an optional desktop window you can move anywhere. It works with keyboard and
 mouse, and with a controller. Type `/pchat` to open or close it.
 
-New in 0.2.2:
+New in 0.2.3:
+
+- **The game's Link puts links into Prime Chat's input**, and channel commands sent alone (`/s`, `/p`, `/fc`, `/t Name`) switch Prime Chat's channel.
+- **Colour after item links stays intact**, and hovering item links shows the game's own item tooltip by default (Settings > Appearance > Layout > Item link hover).
+- **Alliance letters** `(A)`, `(B)`, `(C)` show on alliance lines when provided by the game's alliance list.
+- **Auto-translate & slash-command Tab completion**, vanilla link and player actions (**Try on**, **Compare**, **Search for item**, **Search recipes**, Journal quest click, Status tooltips, **Examine**, **View Adventurer Plate**, **Target**), plus Local/Server/Eorzea clocks, player name formats, real Linkshell names, `Ctrl+R` cycling, `/clearlog`, per-channel sounds, source filters, and window lock/click-through.
+
+Earlier in this playtest:
 
 - **The / key starts a command, every time**, and the game's own chat box stays empty.
 - **Battle lines are not errors.** Defeats, revives and "calls for help" show under Combat in the game's colour.
@@ -54,8 +61,6 @@ New in 0.2.2:
 - **Same-sender grouping.** The name shows once, and the next lines start under the first line's text.
 - **Gil and item loot apart**, each with its own tab filter and colour.
 - **Party tags.** Party and alliance names in their role colour with the job, and an "Entering <duty>." line.
-
-Earlier in this playtest:
 
 - **Tell tabs tidy themselves.** Close one with its ×, Ctrl+W or R2 on a controller, and it comes back with its lines
   at your next tell with that person. Right-click a tab to pin it; at logout, every unpinned tell tab hides.
