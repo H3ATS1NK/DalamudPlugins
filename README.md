@@ -2,13 +2,13 @@
 
 A custom plugin repository for Dalamud (XIVLauncher), the plugin system for Final Fantasy XIV on PC.
 
-> New and not yet tried in game: Sprout+'s own walkway maps, and everything new in Prime Chat 0.2.3 (listed under
+> New and not yet tried in game: Sprout+'s own walkway maps, and everything new in Prime Chat 0.3.0 (listed under
 > Prime Chat below). Tell us what you find (see [Feedback](#feedback)).
 
 | Plugin | Version | What it does | More |
 |---|---|---|---|
 | **Sprout+** | 0.9.0.0 | A leveling guide from level 1 to 100: a small card shows your next step, and a line on screen leads you there. | [About Sprout+](#sprout) |
-| **Prime Chat** | 0.2.3.0 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
+| **Prime Chat** | 0.3.0.0 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
 
 These are unofficial third-party tools. They are not made, checked or endorsed by Square Enix. Third-party tools may
 be against the game's terms of service, so use them at your own risk.
@@ -44,7 +44,13 @@ that never run out of room, a tab for each person you send tells to, search acro
 item, map and player links. It also has an optional desktop window you can move anywhere. It works with keyboard and
 mouse, and with a controller. Type `/pchat` to open or close it.
 
-New in 0.2.3:
+New in 0.3.0:
+
+- **Five visual styles, Recolour Studio & Style Wizard** (`/pchat setup`): **Aether Glass**, **Chronicle**, **Tomestone HUD**, **Storybook** (RP), and **Legacy**, with a two-colour Accent/Surface picker, auto-contrast, and optional **style-matched custom icon packs** across tabs, channels, inline glyphs, and player badges.
+- **Storybook Roleplay mode & three RP moods**: one-click **RP** button in the tab bar (`/pchat rp`) with **Casual**, **Formal**, and **Romantic** moods, `"quote"` highlighting, dimmed `(( OOC ))`, per-speaker tints, Privacy Veil, Scene Focus partner pinning, Scene Export, and RP quick composer with a 500-byte sentence splitter.
+- **Detached secondary chat windows**, **drag text selection**, **achievement links**, **Direct Chat** first-letter transfer, inline `BitmapFontIcon` graphics, `Alt` channel shortcuts, per-tab font size, item/action tooltip scooting, **2D HUD obstacle scooting**, and an optional opt-in **After a duty** message (`Settings > Input & Pad`, off by default).
+
+Earlier in this playtest:
 
 - **The game's Link puts links into Prime Chat's input**, and channel commands sent alone (`/s`, `/p`, `/fc`, `/t Name`) switch Prime Chat's channel.
 - **Colour after item links stays intact**, and hovering item links shows the game's own item tooltip by default (Settings > Appearance > Layout > Item link hover).
