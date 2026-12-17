@@ -2,13 +2,13 @@
 
 A custom plugin repository for Dalamud (XIVLauncher), the plugin system for Final Fantasy XIV on PC.
 
-> New and not yet tried in game: Sprout+'s own walkway maps, and everything new in Prime Chat 0.3.0.2 (listed under
+> New and not yet tried in game: Sprout+'s own walkway maps, and everything new in Prime Chat 0.3.0.3 (listed under
 > Prime Chat below). Tell us what you find (see [Feedback](#feedback)).
 
 | Plugin | Version | What it does | More |
 |---|---|---|---|
 | **Sprout+** | 0.9.0.0 | A leveling guide from level 1 to 100: a small card shows your next step, and a line on screen leads you there. | [About Sprout+](#sprout) |
-| **Prime Chat** | 0.3.0.2 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
+| **Prime Chat** | 0.3.0.3 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
 
 These are unofficial third-party tools. They are not made, checked or endorsed by Square Enix. Third-party tools may
 be against the game's terms of service, so use them at your own risk.
@@ -44,8 +44,13 @@ that never run out of room, a tab for each person you send tells to, search acro
 item, map and player links. It also has an optional desktop window you can move anywhere. It works with keyboard and
 mouse, and with a controller. Type `/pchat` to open or close it.
 
-New in 0.3.0 / 0.3.0.2:
+New in 0.3.0 / 0.3.0.3:
 
+- **`/pchat` hides and shows all of Prime Chat (0.3.0.3)**: closing the main window also hides detached tab windows, and they come back where they were when you open it again.
+- **Fixed a game crash (0.3.0.3)** that could happen a moment after closing the main window while a detached tab window stayed open.
+- **Placing map flags works on the first click (0.3.0.3)**: Ctrl+right-clicking the map puts `<flag>` in your line without taking the keyboard.
+- **"Link in chat" on a map link links that place (0.3.0.3)** instead of wherever your old flag was.
+- **Prime Chat stays on screen in group pose (0.3.0.3)**; you can turn this off in Settings > Input & Pad.
 - **Space before `/` sends as plain text (0.3.0.2)**: leaving a space before `/` (` /dance`, ` /p`, ` /me waves`) sends as plain text on your active channel instead of running a command, matching the game's chat.
 - **Fixed clicking tabs in custom styles (0.3.0.1)** in **Aether Glass**, **Chronicle**, **Storybook**, and **Tomestone HUD**.
 
