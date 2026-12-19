@@ -7,7 +7,7 @@ A custom plugin repository for Dalamud (XIVLauncher), the plugin system for Fina
 
 | Plugin | Version | What it does | More |
 |---|---|---|---|
-| **Sprout+** | 0.9.0.0 | A leveling guide from level 1 to 100: a small card shows your next step, and a line on screen leads you there. | [About Sprout+](#sprout) |
+| **Sprout+** | 0.9.2.0 | A leveling guide from level 1 to 100: a small card shows your next step, and a line on screen leads you there. | [About Sprout+](#sprout) |
 | **Prime Chat** | 0.3.0.3 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
 
 These are unofficial third-party tools. They are not made, checked or endorsed by Square Enix. Third-party tools may
@@ -36,6 +36,21 @@ dungeons on the way.
   messages in your chat log are seen only by you.
 - Your progress and settings stay on your PC. Sprout+ sends nothing to the internet: everything it shows comes from
   your game and its own guide data.
+
+New in 0.9.1 / 0.9.2:
+
+- **Grey walking line (0.9.2.0)**: when the card suggests a teleport or Return, the way on foot is drawn too, so you
+  can keep the gil and walk. Switch it under Settings > The path.
+- **Steadier unlock quests (0.9.2.0)**: the blue unlock quests come in a steadier order and skip ones you cannot reach
+  yet.
+- **Better leads and travel advice (0.9.2.0)**: quests that send you to an area, a ride or an item trade lead to the
+  right place; no teleport suggestions to where you already stand, and clearer advice when there is no walking route.
+- **Looks (0.9.1.0)**: **Aether Glass**, **Chronicle**, **Tomestone HUD** or **Legacy**, with colour palettes and your
+  own accent colour. `/sprout setup` walks you through it.
+- **Walkway maps in far more zones (0.9.1.0)**, now including New Gridania and Middle La Noscea. The line goes around
+  closed doors, and around obstacles when you fly or dive.
+- **Aether currents (0.9.1.0)**: the line bends over to an aether current you have not attuned when one is near your
+  way, with a **Skip** button on the card.
 
 ### Prime Chat
 
