@@ -8,7 +8,7 @@ A custom plugin repository for Dalamud (XIVLauncher), the plugin system for Fina
 | Plugin | Version | What it does | More |
 |---|---|---|---|
 | **Sprout+** | 0.9.2.0 | A leveling guide from level 1 to 100: a small card shows your next step, and a line on screen leads you there. | [About Sprout+](#sprout) |
-| **Prime Chat** | 0.3.0.3 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
+| **Prime Chat** | 0.3.0.4 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
 
 These are unofficial third-party tools. They are not made, checked or endorsed by Square Enix. Third-party tools may
 be against the game's terms of service, so use them at your own risk.
@@ -59,8 +59,9 @@ that never run out of room, a tab for each person you send tells to, search acro
 item, map and player links. It also has an optional desktop window you can move anywhere. It works with keyboard and
 mouse, and with a controller. Type `/pchat` to open or close it.
 
-New in 0.3.0 / 0.3.0.3:
+New in 0.3.0 / 0.3.0.4:
 
+- **Removed the optional after-duty message (0.3.0.4)**: the opt-in setting in Settings > Input & Pad is gone.
 - **`/pchat` hides and shows all of Prime Chat (0.3.0.3)**: closing the main window also hides detached tab windows, and they come back where they were when you open it again.
 - **Fixed a game crash (0.3.0.3)** that could happen a moment after closing the main window while a detached tab window stayed open.
 - **Placing map flags works on the first click (0.3.0.3)**: Ctrl+right-clicking the map puts `<flag>` in your line without taking the keyboard.
@@ -71,7 +72,7 @@ New in 0.3.0 / 0.3.0.3:
 
 - **Five visual styles, Recolour Studio & Style Wizard** (`/pchat setup`): **Aether Glass**, **Chronicle**, **Tomestone HUD**, **Storybook** (RP), and **Legacy**, with a two-colour Accent/Surface picker, auto-contrast, and optional **style-matched custom icon packs** across tabs, channels, inline glyphs, and player badges.
 - **Storybook Roleplay mode & three RP moods**: one-click **RP** button in the tab bar (`/pchat rp`) with **Casual**, **Formal**, and **Romantic** moods, `"quote"` highlighting, dimmed `(( OOC ))`, per-speaker tints, Privacy Veil, Scene Focus partner pinning, Scene Export, and RP quick composer with a 500-byte sentence splitter.
-- **Detached secondary chat windows**, **drag text selection**, **achievement links**, **Direct Chat** first-letter transfer, inline `BitmapFontIcon` graphics, `Alt` channel shortcuts, per-tab font size, item/action tooltip scooting, **2D HUD obstacle scooting**, and an optional opt-in **After a duty** message (`Settings > Input & Pad`, off by default).
+- **Detached secondary chat windows**, **drag text selection**, **achievement links**, **Direct Chat** first-letter transfer, inline `BitmapFontIcon` graphics, `Alt` channel shortcuts, per-tab font size, item/action tooltip scooting, and **2D HUD obstacle scooting**.
 
 Earlier in this playtest:
 
