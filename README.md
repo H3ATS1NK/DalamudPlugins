@@ -8,7 +8,7 @@ A custom plugin repository for Dalamud (XIVLauncher), the plugin system for Fina
 | Plugin | Version | What it does | More |
 |---|---|---|---|
 | **Sprout+** | 0.9.2.0 | A leveling guide from level 1 to 100: a small card shows your next step, and a line on screen leads you there. | [About Sprout+](#sprout) |
-| **Prime Chat** | 0.3.0.4 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
+| **Prime Chat** | 0.3.0.5 | A bigger, clearer chat window with easy tabs, tell tabs, search, saved history and an optional desktop window. | [github.com/H3ATS1NK/PrimeChat](https://github.com/H3ATS1NK/PrimeChat) |
 
 These are unofficial third-party tools. They are not made, checked or endorsed by Square Enix. Third-party tools may
 be against the game's terms of service, so use them at your own risk.
@@ -59,8 +59,10 @@ that never run out of room, a tab for each person you send tells to, search acro
 item, map and player links. It also has an optional desktop window you can move anywhere. It works with keyboard and
 mouse, and with a controller. Type `/pchat` to open or close it.
 
-New in 0.3.0 / 0.3.0.4:
+New in 0.3.0 / 0.3.0.5:
 
+- **Auto-translate fixed and extended (0.3.0.5)**: a phrase sends as the one you picked, the picker has the game's other categories (jobs, places, actions and the rest), and Backspace removes a whole phrase.
+- **Prime Chat stays on screen during cutscenes (0.3.0.5)**: turn it off in Settings > Input & Pad if you prefer the old way.
 - **Removed the optional after-duty message (0.3.0.4)**: the opt-in setting in Settings > Input & Pad is gone.
 - **`/pchat` hides and shows all of Prime Chat (0.3.0.3)**: closing the main window also hides detached tab windows, and they come back where they were when you open it again.
 - **Fixed a game crash (0.3.0.3)** that could happen a moment after closing the main window while a detached tab window stayed open.
